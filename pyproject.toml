@@ -17,7 +17,7 @@ dependencies = [
   "types-Pygments==2.21.0.20261122",
   "update-time==0.0.63",
   "vulture==2.16",
-  "xlsxwriter==3.3.4",
+  "xlsxwriter==3.3.5",
 ]
 
 [tool.mypy]

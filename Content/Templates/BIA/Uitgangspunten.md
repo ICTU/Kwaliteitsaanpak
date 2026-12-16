@@ -1,10 +1,10 @@
 ## Uitgangspunten
 
-De volgende uitgangspunten zijn van toepassing op dit document:
+Bij het uitvoeren van de business impact analyse zijn de volgende uitgangspunten gehanteerd:
 
-| Volgnummer   | Uitgangspunt   |
-|:-------------|:---------------|
-| U01          | {uitgangspunt} |
-| U02          | {uitgangspunt} |
-| U03          | {uitgangspunt} |
-| {volgnummer} | {uitgangspunt} |
+| Volgnummer   | Uitgangspunt             |
+|:-------------|:-------------------------|
+| U01          | De BIO wordt gehanteerd. |
+| U02          | {uitgangspunt}           |
+| U03          | {uitgangspunt}           |
+| {volgnummer} | {uitgangspunt}           |

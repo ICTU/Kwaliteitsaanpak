@@ -4,7 +4,7 @@ De volgende documenten waren input voor de niet-functionele eisen:
 
 | Titel                                                                                    |  Versie  |  Datum  |
 |:-----------------------------------------------------------------------------------------|:---------|:--------|
-| Businessimpactanalyse {het project}                                                    | {versie} | {datum} |
+| Business impact analyse {het project}                                                    | {versie} | {datum} |
 | Data protection impact assessment {het project}                                          | {versie} | {datum} |
 | Impact assessment mensenrechten en algoritmes {het project}                              | {versie} | {datum} |
 | Projectstartarchitectuur {het project}                                                   | {versie} | {datum} |

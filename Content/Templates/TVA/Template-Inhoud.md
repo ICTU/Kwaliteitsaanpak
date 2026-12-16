@@ -4,21 +4,21 @@ De uitgevoerde TVA betreft de hieronder opgenomen processen en voorzieningen.
 
 {Herhaal onderstaande kop en tabel voor elk proces en elke voorziening en vul de naam van het proces/de voorziening in.}
 
-## Beschrijving {proces/voorziening}
+## {proces/voorziening}
 
-| Aspect        | Beschrijving                                                       |
-|:--------------|:-------------------------------------------------------------------|
-| Eigenaar      | {De eigenaar van proces of de voorziening}                         |
-| Beschrijving  | {Beschrijving van het proces of de voorziening}                    |
-| Klant(en)     | {Klanten/gebruikers van het proces of de voorziening}              |
-| Output        | {Belangrijkste output/resultaten van het proces of de voorziening} |
-| Koppelvlakken | {Koppelvlakken met andere processen of voorzieningen}              |
+| Aspect                    | Beschrijving                                                       |
+|:--------------------------|:-------------------------------------------------------------------|
+| Eigenaar                  | {De eigenaar van het proces of de voorziening}                     |
+| Beschrijving              | {Beschrijving van het proces of de voorziening}                    |
+| Gebruikers                | {Gebruikers van het proces of de voorziening}                      |
+| Resultaten                | {Belangrijkste resultaten/output van het proces of de voorziening} |
+| Relaties/afhankelijkheden | {Relevante interne en externe relaties/afhankelijkheden}           |
 
-# Threat and Vulnerability Assessment
+# Threat and vulnerability assessment
 
-Op basis van het resultaat uit de Business Impact Assessment (BIA) is een aanvullende dreigingen- en kwetsbaarhedenanalyse (TVA) uitgevoerd.
+Op basis van het resultaat uit de business impact analyse (BIA) is een aanvullende dreigingen- en kwetsbaarhedenanalyse (TVA) uitgevoerd.
 
-Met deze aanvullende analyse is in kaart gebracht en vastgelegd welke dreigingen en kwetsbaarheden zijn onderkend en welke beveiligingsmaatregelen extra getroffen dienen te worden voor {proces/voorziening} om te kunnen voldoen aan de door middel van de BIA gestelde betrouwbaarheidseisen en waarmee de risico’s tot een voor {organisatie} acceptabel niveau zijn gereduceerd.
+Met deze aanvullende analyse is in kaart gebracht en vastgelegd welke dreigingen en kwetsbaarheden zijn onderkend en tot welke risico's deze leiden. Hiermee is vastgesteld voor welke risico's (extra) beveiligingsmaatregelen getroffen dienen te worden voor {proces/voorziening} om te kunnen voldoen aan de door middel van de BIA gestelde betrouwbaarheidseisen en zo de risico’s tot een voor {organisatie} acceptabel niveau te reduceren.
 
 Het resultaat van de BIA, waarin de betrouwbaarheidseisen ten aanzien van de {proces/voorziening} zijn bepaald, is in {referentie} te vinden. Onderstaand zijn de resultaten van de threat and vulnerability assessment (TVA) opgenomen en de daaruit voortgekomen controls met bijbehorende maatregelen die getroffen dienen te worden.
 
@@ -37,10 +37,11 @@ De TVA is samen met de volgende personen uitgevoerd:
 
 ## Aanpak TVA
 
-In een workshop zijn de grootste dreigingen en kwetsbaarheden voor {proces/voorziening} in beeld gebracht, uitgaande van de reeds bestaande securitymaatregelen die al aanwezig zijn. Dit heeft geleid tot een score op specifieke risico’s. De score is berekend volgens de volgende methodiek:
+In een workshop zijn de grootste dreigingen en kwetsbaarheden voor {proces/voorziening} in beeld gebracht, uitgaande van de securitymaatregelen die al aanwezig zijn. De combinatie van dreigingen en kwetsbaarheden met business impact heeft geleid tot risico's. De omvang van de risico's is berekend volgens de volgende methodiek:
 
-Kans = Dreiging x Kwetsbaarheid
-Risico = Kans x Business Impact
+Kans = Dreiging × Kwetsbaarheid
+
+Risico = Kans × Business impact
 
 | Kans/Impact | Zeer laag | Laag       | Middel | Hoog      | Zeer hoog |
 |:------------|:----------|:-----------|:-------|:----------|:----------|
@@ -50,28 +51,35 @@ Risico = Kans x Business Impact
 | Laag        | Zeer laag | Laag       | Laag   | Middel    | Middel    |
 | Zeer laag   | Zeer laag | Zeer laag  | Laag   | Laag      | Middel    |
 
-## Onderkende risico’s
+## Dreigingen
 
-Tijdens de TVA zijn de onderstaande risico’s onderkend. In de analyse is bepaald wat de scores van de dreiging en kwetsbaarheid zijn. {optioneel, kan ook een bruto analyse zijn} Dit betreffen netto risicoscores waarbij rekening is gehouden met reeds genomen maatregelen. Onderstaande tabel beschrijft de risico’s met de hoogste risicoscore.
+Tijdens de TVA zijn de onderstaande dreigingen onderkend.
 
-| Nr.  | Dreiging   | Risicoscore   |
-|-----:|:-----------|:--------------|
-| {nr} | {dreiging} | {risicoscore} |
-| {nr} | {dreiging} | {risicoscore} |
+| Nr.  | Dreiging   | Omschrijving   |
+|-----:|:-----------|:---------------|
+| {nr} | {dreiging} | {omschrijving} |
+| {nr} | {dreiging} | {omschrijving} |
 
-## Maatregelen
+## Kwetsbaarheden
 
-Op basis van de bovenstaande onderkende risico’s zijn controls geselecteerd en aanvullende maatregelen uitgewerkt.
+Tijdens de TVA zijn de onderstaande kwetsbaarheden onderkend.
 
-De aanvullende maatregelen zijn uitgewerkt in onderstaande tabel welke gekoppeld zijn aan de risiconummers uit de bovenstaande tabel.
+| Nr.  | Kwetsbaarheid   | Omschrijving   |
+|-----:|:----------------|:---------------|
+| {nr} | {kwetsbaarheid} | {omschrijving} |
+| {nr} | {kwetsbaarheid} | {omschrijving} |
 
-| Nr.  | Maatregel   | Risico   | Soort   | Belegd bij   | Status   |
-|-----:|:------------|:---------|:--------|:-------------|:---------|
-| {nr} | {maatregel} | {risico} | {soort} | {belegd bij} | {status} |
-| {nr} | {maatregel} | {risico} | {soort} | {belegd bij} | {status} |
+## Risico's
+
+De combinatie van dreigingen en kwetsbaarheden leidt tot de volgende risico's.
+
+| Nr.  | Dreiging   | Kwetsbaarheid   | Impact   | Risico                           |
+|-----:|:-----------|:----------------|:---------|:---------------------------------|
+| {nr} | {dreiging} | {maatregel}     | {impact} | {(zeer) laag/middel/(zeer) hoog} |
+| {nr} | {dreiging} | {maatregel}     | {impact} | {(zeer) laag/middel/(zeer) hoog} |
 
 ## Advies
 
-Het advies is de beschreven aanvullende maatregelen zoals in dit hoofdstuk beschreven voor de {proces/voorziening} te implementeren, aanvullend op de bestaande maatregelen, om daarmee aan de gestelde betrouwbaarheidseisen te voldoen.
+Het advies is de aanvullende maatregelen te treffen voor risico's met een score van {middel en hoger} om daarmee aan de gestelde betrouwbaarheidseisen voor {proces/voorziening} te voldoen.
 
-De {eindverantwoordelijke} is voor {proces/voorziening} verantwoordelijk voor het implementeren van de maatregelen als beschreven in deze rapportage. De uitvoering van deze maatregelen zijn belegd bij {verantwoordelijke}, {hij/zij} dient ervoor te zorgen dat aanvullende maatregelen in een verbeterplan worden opgenomen.
+De {eindverantwoordelijke} is voor {proces/voorziening} verantwoordelijk voor het implementeren van de maatregelen tegen de risico's als beschreven in deze rapportage. De uitvoering van deze maatregelen is belegd bij {verantwoordelijke}. {Verantwoordelijke} dient ervoor te zorgen dat aanvullende maatregelen in een verbeterplan worden opgenomen.

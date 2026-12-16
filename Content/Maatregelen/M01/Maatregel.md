@@ -8,7 +8,7 @@ De onderstaande tabel bevat de in deze paragraaf beschreven producten. Het vinkj
 
 | Product | Voor start | Voorfase | Realisatiefase | Verantwoordelijke organisatie |
 |---------|------------|----------|----------------|-------------------------------|
-| [submeasure-title]Businessimpactanalyse[/submeasure-title]                             | ✔          | ⚙        | ⚙              | opdrachtgever                 |
+| [submeasure-title]Business impact analyse[/submeasure-title]                             | ✔          | ⚙        | ⚙              | opdrachtgever                 |
 | [submeasure-title]Data protection impact assessment[/submeasure-title]                   | ✔          | ⚙        | ⚙              | opdrachtgever                 |
 | [submeasure-title]Impact assessment mensenrechten en algoritmes[/submeasure-title]       | ✔          | ⚙        | ⚙              | opdrachtgever                 |
 | [submeasure-title]Projectstartarchitectuur en solution architectuur [/submeasure-title]  | ✔          | ⚙        | ⚙              | opdrachtgever                 |
@@ -30,11 +30,11 @@ De onderstaande tabel bevat de in deze paragraaf beschreven producten. Het vinkj
 | [submeasure-title]Release notes[/submeasure-title]                                       |            |          | ✔              | ICTU                          |
 | [submeasure-title]Vrijgaveadvies[/submeasure-title]                                      |            |          | ✔              | opdrachtgever                 |
 
-### Businessimpactanalyse
+### Business impact analyse
 
 <!-- submeasures: 1 -->
 
-In een businessimpactanalyse (BIA) legt de opdrachtgevende organisatie vast hoe belangrijk informatiebeveiliging is voor de eigen bedrijfsvoering/processen. Naast de gevoeligheid voor incidenten komt hierin ook de 'risk appetite' van de organisatie tot uiting: de risico’s die een organisatie bereid is te accepteren. Alleen de opdrachtgevende organisatie zelf kan hierover een uitspraak doen.
+In een business impact analyse (BIA) legt de opdrachtgevende organisatie vast hoe belangrijk informatiebeveiliging is voor de eigen bedrijfsvoering/processen. Naast de gevoeligheid voor incidenten komt hierin ook de 'risk appetite' van de organisatie tot uiting: de risico’s die een organisatie bereid is te accepteren. Alleen de opdrachtgevende organisatie zelf kan hierover een uitspraak doen.
 
 Beschikbare templates:
 
@@ -189,7 +189,7 @@ Beschikbare templates:
 
 <!-- submeasures: 13 -->
 
-Het informatiebeveiligingsplan vormt een praktisch toepasbaar document dat uitlegt binnen welke kaders bescherming geleverd wordt tegen welke dreigingen en met welke maatregelen die bescherming vorm krijgt. Belangrijkste bronnen voor het informatiebeveiligingsplan zijn de projectstartarchitectuur (PSA), businessimpactanalyse (BIA), data protection impact assessment (DPIA) en de threat and vulnerability assessment (TVA).
+Het informatiebeveiligingsplan vormt een praktisch toepasbaar document dat uitlegt binnen welke kaders bescherming geleverd wordt tegen welke dreigingen en met welke maatregelen die bescherming vorm krijgt. Belangrijkste bronnen voor het informatiebeveiligingsplan zijn de projectstartarchitectuur (PSA), business impact analyse (BIA), data protection impact assessment (DPIA) en de threat and vulnerability assessment (TVA).
 
 Het Besluit Voorschrift Informatiebeveiliging Rijksdienst 2007 (VIR 2007) bevat een methode om te komen tot een systematische aanpak van informatiebeveiliging. Eén van de vereisten van het VIR 2007 is dat voor elk informatiesysteem en voor elk verantwoordelijkheidsgebied een afhankelijkheids- en kwetsbaarheidsanalyse (A&K-analyse) wordt uitgevoerd.
 
@@ -258,10 +258,10 @@ Waar mogelijk stelt de opdrachtgevende organisatie ook andere relevante informat
 ```mermaid
 flowchart TD
     accTitle: Relaties tussen producten
-    accDescr: Businessimpactanalyse (BIA), data protection impact assessment (DPIA), impact assessment mensenrechten en algoritmes (IAMA) en projectstartarchitectuur (PSA) zijn input voor de voorfase. Functionele eisen (FE), niet-functionele eisen (NFE), informatiebeveiligingsplan (IB), productbacklog (PB), ontwerp en architectuur (O&A), kwaliteitsplan (KP) en testplannen (TP) zijn de output van de voorfase. De relaties tussen de verschillende producten zijn als volgt. De businessimpactanalyse, de data protection impact analyse en de impact assessment mensenrechten en algoritmes vormen input voor de PSA. De projectstartarchitectuur vormt input voor functionele eisen, niet-functionele eisen en informatiebeveiligingsplan. De functionele eisen vormen input voor de productbacklog en voor ontwerp en architectuur. De niet-functionele eisen vormen input voor productbacklog, ontwerp en architectuur en kwaliteitsplan. Het informatiebeveiligingsplan vormt input voor ontwerp en architectuur en kwaliteitsplan. De productbacklog en ontwerp en architectuur, tenslotte, zijn input voor de testplannen.
+    accDescr: Business impact analyse (BIA), data protection impact assessment (DPIA), impact assessment mensenrechten en algoritmes (IAMA) en projectstartarchitectuur (PSA) zijn input voor de voorfase. Functionele eisen (FE), niet-functionele eisen (NFE), informatiebeveiligingsplan (IB), productbacklog (PB), ontwerp en architectuur (O&A), kwaliteitsplan (KP) en testplannen (TP) zijn de output van de voorfase. De relaties tussen de verschillende producten zijn als volgt. De business impact analyse, de data protection impact analyse en de impact assessment mensenrechten en algoritmes vormen input voor de PSA. De projectstartarchitectuur vormt input voor functionele eisen, niet-functionele eisen en informatiebeveiligingsplan. De functionele eisen vormen input voor de productbacklog en voor ontwerp en architectuur. De niet-functionele eisen vormen input voor productbacklog, ontwerp en architectuur en kwaliteitsplan. Het informatiebeveiligingsplan vormt input voor ontwerp en architectuur en kwaliteitsplan. De productbacklog en ontwerp en architectuur, tenslotte, zijn input voor de testplannen.
 
     subgraph input [Input voorfase]
-        BIA["Businessimpactanalyse"]
+        BIA["Business impact analyse"]
         DPIA["Data protection impact assessment"]
         IAMA["Impact assessment mensenrechten en algoritmes"]
         PSA["Projectstartarchitectuur"]
@@ -294,7 +294,7 @@ flowchart TD
 
 Bovenstaande figuur laat de belangrijkste relaties zien tussen de verschillende producten die de input en output van de voorfase vormen. Naast de informatiestromen zoals door de pijlen weergegeven zijn er in de praktijk nog meer verbanden tussen de producten. Zo kan de gekozen oplossing in de architectuur van invloed zijn op de maatregelen in het informatiebeveiligingsplan of leiden niet-functionele eisen tot extra functionele eisen.
 
-Omdat in de praktijk niet alle informatie uit businessimpactanalyse, data protection impact assessment en impact assessment mensenrechten en algoritmes in detail in de projectstartarchitectuur kan worden opgenomen stelt opdrachtgever deze documenten ook ter beschikking aan het project. Projectmedewerkers kunnen zo deze documenten raadplegen bij het opstellen van de functionele en niet-functionele eisen en het informatiebeveiligingsplan.
+Omdat in de praktijk niet alle informatie uit business impact analyse, data protection impact assessment en impact assessment mensenrechten en algoritmes in detail in de projectstartarchitectuur kan worden opgenomen stelt opdrachtgever deze documenten ook ter beschikking aan het project. Projectmedewerkers kunnen zo deze documenten raadplegen bij het opstellen van de functionele en niet-functionele eisen en het informatiebeveiligingsplan.
 
 ### Rationale
 

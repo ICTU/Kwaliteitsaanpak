@@ -1,5 +1,5 @@
 <!-- begin: frontpage -->
-# Business Impact Analyse
+# Business impact analyse
 
 ## {Productnaam, versie}
 

@@ -8,7 +8,7 @@ De onderstaande tabellen bevatten afkortingen en termen die voorkomen in de $KWA
 |:----------|:----------|:------------|
 | **API** | application programming interface | een vastgelegde interface waarmee **software** functionaliteit of gegevens beschikbaar stelt aan andere software |
 | **ART** | automatische **regressietest** | **regressietest** die geautomatiseerd wordt uitgevoerd, bijvoorbeeld bij elke wijziging in de continuous delivery pipeline |
-| **BIA** | businessimpactanalyse | $BIA$ |
+| **BIA** | business impact analyse | $BIA$ |
 | **BIO** | Baseline Informatiebeveiliging Overheid | het gemeenschappelijke normenkader voor informatiebeveiliging van alle overheidslagen, gebaseerd op NEN-ISO/IEC 27001 en 27002 |
 | **DoD** | definition of done | de door het **scrumteam** vastgestelde criteria waaraan een user story moet voldoen om als gereed te gelden, waaronder het voldoen aan de kwaliteitsnormen |
 | **DoR** | definition of ready | de door het **scrumteam** vastgestelde criteria waaraan een user story moet voldoen voordat deze in een sprint kan worden opgepakt |

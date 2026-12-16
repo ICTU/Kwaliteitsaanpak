@@ -2,7 +2,7 @@
 
 ## Kwaliteitsaanpak
 
-* In M01 "Het project ontvangt en levert in elke fase vastgestelde producten en informatie", links naar het template Business Impact Analyse en het template Threat and Vulnerability Assessment toegevoegd.
+* In M01 "Het project ontvangt en levert in elke fase vastgestelde producten en informatie" zijn links naar het template Business impact analyse en het template Threat and vulnerability assessment toegevoegd.
 * De figuur met de relaties tussen de voorfaseproducten in maatregel M01 is opnieuw getekend; de volledige namen van de producten staan nu in de figuur zelf.
 * In de HTML-versie wordt de inhoudsopgave op brede schermen getoond als navigatiemenu aan de linkerkant van het scherm dat zichtbaar blijft tijdens het scrollen.
 * In de HTML-versie van de Kwaliteitsaanpak tonen afkortingen hun betekenis als de lezer de muis op de afkorting houdt. Elke afkorting linkt bovendien naar de afkorting in de bijlage "Terminologie en afkortingen".
@@ -14,7 +14,7 @@
 ## Kwaliteitsaanpak en alle templates
 
 * De tabel in de bijlage "Terminologie en afkortingen" is gesplitst in een tabel met afkortingen en een tabel met termen. De tabel met afkortingen geeft per afkorting de betekenis en een toelichting.
-* De spelling van termen en afkortingen is in alle teksten in overeenstemming gebracht met de bijlage "Terminologie en afkortingen", bijvoorbeeld "scrumteam", "scrummaster", "productowner", "productbacklog", "softwarearchitectuurdocument", "interactieontwerp" en "businessimpactanalyse".
+* De spelling van termen en afkortingen is in alle teksten in overeenstemming gebracht met de bijlage "Terminologie en afkortingen", bijvoorbeeld "scrumteam", "scrummaster", "productowner", "productbacklog", "softwarearchitectuurdocument" en "interactieontwerp".
 
 ## Template Kwaliteitsplan
 
@@ -23,19 +23,19 @@
 
 ## Template Inwerkplan Software Delivery Manager
 
-- Een template Inwerkplan Software Delivery Manager toegevoegd aan de set van templates.
+* Een template Inwerkplan Software Delivery Manager toegevoegd aan de set van templates.
 
 ## Template Niet-Functionele Eisen
 
 * De pagina's in de hoofdstukken met de eisen zijn landscape zodat de tabellen beter leesbaar zijn.
 
-## Template Business Impact Analyse
+## Template Business impact analyse
 
-* Een neutraal template Business Impact Analyse toegevoegd aan de set van templates.
+* Een neutraal template Business impact analyse toegevoegd aan de set van templates.
 
-## Template Threat and Vulnerability Assessment
+## Template Threat and vulnerability assessment
 
-* Een neutraal template Threat and Vulnerability Assessment toegevoegd aan de set van templates.
+* Een neutraal template Threat and vulnerability assessment toegevoegd aan de set van templates.
 
 ## Toolgidsen
 
@@ -48,7 +48,7 @@
 
 ## GitHub pages
 
-- De lijst met templates is gesplitst in ICTU-templates en neutrale templates.
+* De lijst met templates is gesplitst in ICTU-templates en neutrale templates.
 
 # Versie 5.4.1, 28 september 2026
 

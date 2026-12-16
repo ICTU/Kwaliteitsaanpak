@@ -4,6 +4,6 @@ De volgende documenten waren input voor dit document:
 
 | Titel                                                    | Versie   | Datum   |
 |:---------------------------------------------------------|:---------|:--------|
-| {Inputdocumenten, bijvoorbeeld opdracht memo, Jira-epic} | {versie} | {datum} |
+| {Inputdocumenten, bijvoorbeeld opdrachtmemo, Jira-epic}  | {versie} | {datum} |
 | {Contextdocumenten, bijvoorbeeld bestaande documentatie} | {versie} | {datum} |
 | {titel}                                                  | {versie} | {datum} |

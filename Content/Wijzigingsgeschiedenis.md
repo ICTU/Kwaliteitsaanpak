@@ -1,4 +1,4 @@
-# Versie 5.5.0, nog te releasen
+# Versie 5.5.0, 21 december 2026
 
 ## Kwaliteitsaanpak
 

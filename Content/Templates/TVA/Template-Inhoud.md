@@ -1,6 +1,6 @@
 # Processen en voorzieningen
 
-De uitgevoerde TVA betreft de hieronder opgenomen processen en voorzieningen.
+Het uitgevoerde TVA betreft de hieronder opgenomen processen en voorzieningen.
 
 {Herhaal onderstaande kop en tabel voor elk proces en elke voorziening en vul de naam van het proces/de voorziening in.}
 
@@ -20,7 +20,7 @@ Op basis van het resultaat uit de business impact analyse (BIA) is een aanvullen
 
 Met deze aanvullende analyse is in kaart gebracht en vastgelegd welke dreigingen en kwetsbaarheden zijn onderkend en tot welke risico's deze leiden. Hiermee is vastgesteld voor welke risico's (extra) beveiligingsmaatregelen getroffen dienen te worden voor {proces/voorziening} om te kunnen voldoen aan de door middel van de BIA gestelde betrouwbaarheidseisen en zo de risico’s tot een voor {organisatie} acceptabel niveau te reduceren.
 
-Het resultaat van de BIA, waarin de betrouwbaarheidseisen ten aanzien van de {proces/voorziening} zijn bepaald, is in {referentie} te vinden. Onderstaand zijn de resultaten van de threat and vulnerability assessment (TVA) opgenomen en de daaruit voortgekomen controls met bijbehorende maatregelen die getroffen dienen te worden.
+Het resultaat van de BIA, waarin de betrouwbaarheidseisen ten aanzien van de {proces/voorziening} zijn bepaald, is in {referentie} te vinden. Onderstaand zijn de resultaten van het threat and vulnerability assessment (TVA) opgenomen en de daaruit voortgekomen controls met bijbehorende maatregelen die getroffen dienen te worden.
 
 ## Behandeling uitkomst TVA
 
@@ -28,7 +28,7 @@ Het verantwoordelijke management of de opdrachtgever kan hiermee beslissen of de
 
 ## Uitvoering TVA
 
-De TVA is samen met de volgende personen uitgevoerd:
+Het TVA is samen met de volgende personen uitgevoerd:
 
 | Naam   | Functie   |
 |:-------|:----------|
@@ -53,7 +53,7 @@ Risico = Kans × Business impact
 
 ## Dreigingen
 
-Tijdens de TVA zijn de onderstaande dreigingen onderkend.
+Tijdens het TVA zijn de onderstaande dreigingen onderkend.
 
 | Nr.  | Dreiging   | Omschrijving   |
 |-----:|:-----------|:---------------|
@@ -62,7 +62,7 @@ Tijdens de TVA zijn de onderstaande dreigingen onderkend.
 
 ## Kwetsbaarheden
 
-Tijdens de TVA zijn de onderstaande kwetsbaarheden onderkend.
+Tijdens het TVA zijn de onderstaande kwetsbaarheden onderkend.
 
 | Nr.  | Kwetsbaarheid   | Omschrijving   |
 |-----:|:----------------|:---------------|

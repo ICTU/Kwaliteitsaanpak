@@ -1,0 +1,5 @@
+## Over dit document
+
+Betrouwbare informatie en betrouwbaar werkende voorzieningen zijn een noodzaak om op een verantwoorde wijze processen te kunnen uitvoeren. Informatiebeveiliging dient ervoor te zorgen dat deze betrouwbaarheid wordt bewerkstelligd. Betrouwbare informatievoorziening is overeenkomstig het Besluit Voorschrift Informatiebeveiliging Rijksdienst 2007 (VIR 2007) de verantwoordelijkheid van de lijnmanager. Door op een systematische wijze na te gaan welke risico’s er zijn en vervolgens vast te stellen welke daarvan al dan niet acceptabel zijn, kan er een bewuste afweging worden gemaakt.
+
+Het VIR vereist een expliciete risicoafweging, maar de manier waarop is niet voorgeschreven. Voor deze situatie is een risicoanalyse uitgevoerd die geïnspireerd is op de IRAM (Information Risk Assessment Methodology) van het ISF (Information Security Forum). In deze risicoanalyse staat het uitvoeren van een BIA (business impact analyse) en een TVA (threat and vulnerability assessment) centraal. Over de uitkomsten van de BIA is gerapporteerd in {referentie}. De uitkomsten van het TVA zijn in dit document te vinden.

@@ -11,7 +11,7 @@ In de voorfase worden de volgende producten gerealiseerd op basis van {bronnen, 
 | Onderdeel voorfase                       | Inhoudelijk verantwoordelijk | Penvoerder   | Review en meewerken aan |
 | :--------------------------------------- | :--------------------------- | :----------- | :---------------------- |
 | Projectstartarchitectuur (PSA)           | {verantwoordelijke}          | {penvoerder} | ICTU, {reviewers}       |
-| Businessimpactanalyse (BIA)            | {verantwoordelijke}          | {penvoerder} | ICTU, {reviewers}       |
+| Business impact analyse (BIA)            | {verantwoordelijke}          | {penvoerder} | ICTU, {reviewers}       |
 | Data protection impact assessment (DPIA) | {verantwoordelijke}          | {penvoerder} | ICTU, {reviewers}       |
 | Impact assessment mensenrechten en algoritmes (IAMA) | {verantwoordelijke}          | {penvoerder} | ICTU, {reviewers}       |
 | Globaal functioneel ontwerp (GFO)        | {verantwoordelijke}          | ICTU         | {reviewers}             |

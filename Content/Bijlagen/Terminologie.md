@@ -8,7 +8,7 @@ De onderstaande tabellen bevatten afkortingen en termen die voorkomen in de $KWA
 |:----------|:----------|:------------|
 | **API** | application programming interface | een vastgelegde interface waarmee **software** functionaliteit of gegevens beschikbaar stelt aan andere software |
 | **ART** | automatische **regressietest** | **regressietest** die geautomatiseerd wordt uitgevoerd, bijvoorbeeld bij elke wijziging in de continuous delivery pipeline |
-| **BIA** | businessimpactanalyse | $BIA$ |
+| **BIA** | business impact analyse | $BIA$ |
 | **BIO** | Baseline Informatiebeveiliging Overheid | het gemeenschappelijke normenkader voor informatiebeveiliging van alle overheidslagen, gebaseerd op NEN-ISO/IEC 27001 en 27002 |
 | **DoD** | definition of done | de door het **scrumteam** vastgestelde criteria waaraan een user story moet voldoen om als gereed te gelden, waaronder het voldoen aan de kwaliteitsnormen |
 | **DoR** | definition of ready | de door het **scrumteam** vastgestelde criteria waaraan een user story moet voldoen voordat deze in een sprint kan worden opgepakt |
@@ -85,7 +85,7 @@ De onderstaande tabellen bevatten afkortingen en termen die voorkomen in de $KWA
 | **regressietest** | test die na een wijziging controleert of niet-gewijzigde delen van een systeem nog steeds correct functioneren |
 | **release** | een voor gebruik vrijgegeven versie van de **software** |
 | **release notes** | een overzicht van de wijzigingen in een **release** |
-| **Scrum** | Scrum is een lichtgewicht raamwerk dat mensen, teams en organisaties helpt om waarde te creёren door middel van adaptieve oplossingen voor complexe problemen [Scrumgids] |
+| **Scrum** | een lichtgewicht raamwerk dat mensen, teams en organisaties helpt om waarde te creёren door middel van adaptieve oplossingen voor complexe problemen [Scrumgids] |
 | **scrummaster** | De scrummaster is verantwoordelijk voor het opzetten van **Scrum**, zoals staat beschreven in de Scrumgids [Scrumgids] |
 | **scrumteam** | Een scrumteam bestaat uit één **scrummaster**, één **productowner** en **ontwikkelaars** (*developers* in de Scrumgids) [Scrumgids] |
 | **securityadviseur** | adviseert over de informatiebeveiliging van softwareontwikkelprojecten, de ontwikkelde software en de bijbehorende ontwikkel- en bedrijfsprocessen en werkt hierbij samen met de kwaliteitsmanager, SDM, projectleider en productowner |
